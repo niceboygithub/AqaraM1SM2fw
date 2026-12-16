@@ -63,7 +63,7 @@ model=""
 #
 # Version and md5sum
 #
-FIRMWARE_URL="https://raw.githubusercontent.com/G0m3e/AqaraM1SM2fw/main"
+FIRMWARE_URL="https://raw.githubusercontent.com/niceboygithub/AqaraM1SM2fw/main"
 VERSION="4.5.60_0027.0756"
 COOR_MD5SUM="6d12a556817657e6682fdfcd26871459"
 KERNEL_MD5SUM="3f844959fd347bb331c251546479b4aa"
